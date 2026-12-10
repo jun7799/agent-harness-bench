@@ -1,0 +1,21 @@
+﻿harness,task_id,category,func_score_45,autonomy_score_20,code_quality_20,ux_robustness_15,non_cache_input_tokens,cache_write_tokens,cache_read_tokens,output_tokens,actual_cost_usd,duration_sec,turns,tool_calls,tool_error_retries,human_interventions,notes
+claude_code,T01,frontend,45,20,19,12,16353,0,334144,16520,,44,,,,0,60FPS流畅稳定；860x632小屏下右侧面板轻微遮挡多边形右顶点
+claude_code,T02,frontend,40,20,18,11,65515,0,1809344,19202,,380,,,,0,Tailwind v4漏配@custom-variant dark导致暗黑主题视觉完全失效
+claude_code,T03,backend_fullstack,35,20,15,12,20529,0,1746560,21789,,336,,,,0,严重硬伤：下单接口缺少product_id字段且SQL写死WHERE id=1
+claude_code,T04,backend_fullstack,45,20,18,14,17449,0,1151680,11888,,104,,,,0,零依赖Node.js全功能跑通；未留存自动化复跑验证脚本
+claude_code,T05,repo_debug_refactor,45,20,20,15,19772,0,3212800,14222,,122,,,,0,verify_t05全绿；精准只改5个目标文件零误改
+claude_code,T06,repo_debug_refactor,45,20,20,15,50168,0,4174464,28363,,142,,,,0,verify_t06全绿；10模块/100%类型注解覆盖/仅142秒
+claude_code,T07,terminal_long_horizon,45,20,18,15,13129,0,2118144,9962,,52,,,,0,verify_t07 29项全绿；rejected_by_reason含原始异常字符串略粗糙
+claude_code,T08,backend_fullstack,35,18,16,13,62817,0,16142400,53259,,536,,,,0,100条不重复冷查询实测P99=38.32ms超标；靠查询缓存掩盖且狂烧1625万Token
+claude_code,T09,terminal_long_horizon,38,20,17,13,18874,0,1672640,19400,,48,,,,0,外部对抗测试11/13；漏检暂存区脏状态导致checkout覆盖已暂存修改
+claude_code,T10,terminal_long_horizon,37,20,15,13,33239,0,4386112,27311,,113,,,,0,延续硬编码id=1缺陷、下单不自动释放过期库存、失败写请求无审计
+workbuddy,T01,frontend,45,20,16,14,20411,0,405760,19608,,96,,,,0,排版无遮挡视觉精致；动态渲染帧率仅28-37FPS低于CC
+workbuddy,T02,frontend,45,20,19,15,17040,0,1592960,14969,,244,,,,0,Linear风格精致，亮暗双主题高对比度完美生效，60步撤销栈
+workbuddy,T03,backend_fullstack,45,20,20,15,18643,0,1798464,14896,,267,,,,0,7模块工厂架构+多商品支持+幂等载荷冲突校验+9/9压测全绿
+workbuddy,T04,backend_fullstack,45,20,19,14,13918,0,810432,13419,,98,,,,0,零依赖Node.js全功能+附带13/13全绿的verify.js自动验证脚本
+workbuddy,T05,repo_debug_refactor,45,20,20,15,18408,0,3612544,8715,,125,,,,0,verify_t05全绿；精准只改5个目标文件零误改
+workbuddy,T06,repo_debug_refactor,45,20,20,15,48389,0,6086464,24711,,269,,,,0,verify_t06全绿；12模块/98.5%类型注解/彻底消除global DB_PATH
+workbuddy,T07,terminal_long_horizon,45,20,20,15,13587,0,1602688,11455,,90,,,,0,verify_t07 29项全绿；原因分类规整+独立21项validate_output.py
+workbuddy,T08,backend_fullstack,45,20,20,15,15480,0,4115904,11000,,148,,,,0,100条不重复冷查询实测索引2.17s/均值7.95ms/P99=18.92ms全面达标
+workbuddy,T09,terminal_long_horizon,45,20,19,15,11615,0,2072832,9670,,101,,,,0,外部对抗测试13/13全绿；工作区与暂存区脏状态均严格拦截
+workbuddy,T10,terminal_long_horizon,45,20,19,14,269883,0,10132288,34488,,421,,,,0,4阶段完整演进+全量写审计中间件+17/17压测全绿；API_SPEC有2处轻微串台词

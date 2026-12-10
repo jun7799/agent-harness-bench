@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Generated benchmark artifacts & local runs
+runs/
+results/
+exam_pack/
+exam_pack.zip
+results_report.md
+fixtures/T07_dirty_data/raw_data/
+verifiers/t07_ground_truth.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.db
+*.db-shm
+*.db-wal
