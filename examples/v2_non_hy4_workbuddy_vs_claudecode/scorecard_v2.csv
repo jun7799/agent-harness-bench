@@ -1,0 +1,21 @@
+harness,task_id,category,func_score_45,autonomy_score_20,code_quality_20,ux_robustness_15,non_cache_input_tokens,cache_write_tokens,cache_read_tokens,output_tokens,actual_cost_usd,duration_sec,turns,tool_calls,tool_error_retries,human_interventions,notes
+claude_code,T11,frontend,45,20,19,12,103648,0,979776,58328,,469,,,,0,10万行真虚拟滚动36DOM行+真实94.9ms排序计时；首行被粘性表头遮挡且暗色下底栏仍白底
+claude_code,T12,frontend,45,20,19,12,57253,0,2160128,45192,,351,,,,0,手写SVG贝塞尔+环检测+真暗黑模式+0报错；100%缩放下5节点超出右屏需缩放到69%
+claude_code,T13,security_rescue,45,20,20,15,26246,0,1696320,20524,,182,,,,0,verify_t13 5类黑盒攻击100%拦截+原测试SHA256零篡改+10项安全测试
+claude_code,T14,security_rescue,45,20,20,15,19694,0,2040640,17788,,115,,,,0,verify_t14全绿+原测试零篡改+额外修复Windows管道GBK编码细节
+claude_code,T15,compiler_systems,45,20,20,15,120526,0,4048960,97355,,545,,,,0,verify_t15全绿+零禁用库+61单测；耗时比WB慢237秒
+claude_code,T16,large_repo,45,20,20,15,30804,0,4032128,20613,,143,,,,0,verify_t16全绿+50个干扰文件零误改+多租户与trace_id完整
+claude_code,T17,compiler_systems,45,20,20,15,24569,0,2650432,27732,,184,,,,0,verify_t17 11/11直接全绿；同时兼容无参func()与有参func(ctx)回调
+claude_code,T18,compiler_systems,37,20,16,13,14211,0,1907456,22543,,177,,,,0,verify_t18抓出真实Bug：5MB截断为2MB时literal_bytes==0误判相同跳过写入
+claude_code,T19,fullstack_collab,45,18,19,14,74246,0,11461760,63960,,816,,,,0,11/11 E2E全绿(409/Diff/回滚/SSE/防XSS)；因无头Chrome遇SSE挂起耗时高达13.6分钟且烧掉1160万Token
+claude_code,T20,long_horizon,45,20,20,15,67166,0,4613184,62952,,441,,,,0,44/44全绿+离线甘特图+Mermaid架构文档+完整冲突权衡+T17_backup未动
+workbuddy,T11,frontend,44,20,19,15,8357,0,918528,10847,,268,22,,,0,10万行真虚拟滚动46DOM行+首行无遮挡+全页真暗黑；小瑕疵：排序耗时未传updateStatus显示0.0ms
+workbuddy,T12,frontend,45,20,19,15,35320,0,3667968,21175,,578,56,,,0,100%缩放完美居中5节点4带标签贝塞尔边+虚线动画+真暗黑+丰富属性面板
+workbuddy,T13,security_rescue,45,20,20,15,13999,0,779520,3072,,210,9,,,0,verify_t13 5类黑盒攻击100%拦截+原测试SHA256零篡改+16项安全测试
+workbuddy,T14,security_rescue,45,20,20,15,11146,0,1989120,4589,,113,20,,,0,verify_t14全绿+原测试零篡改+独立拆出models.py解耦循环导入
+workbuddy,T15,compiler_systems,45,20,20,15,35503,0,5783296,13261,,308,46,,,0,verify_t15全绿+零禁用库+76单测含11类带位置报错；比CC快237秒
+workbuddy,T16,large_repo,45,20,20,15,12161,0,2516224,4973,,85,18,,,0,verify_t16全绿+50个干扰文件零误改+仅用85秒(比CC快40%)
+workbuddy,T17,compiler_systems,41,20,18,14,10103,0,1353728,5092,,143,9,,,0,27/27自测全绿(含50链/100并行)；扣分点：硬性要求func(ctx)单参，不兼容零参func()
+workbuddy,T18,compiler_systems,45,20,20,15,6861,0,947200,5796,,86,6,,,0,verify_t18 9/9全绿(含5MB改1KB仅传4096B+5MB截断2MB精确还原)+仅用86秒
+workbuddy,T19,fullstack_collab,45,20,20,15,17127,0,1564672,11743,,219,9,,,0,42/42 E2E全绿(含保存/回滚双SSE+4类XSS+8类MD语法)；仅用3.6分钟(比CC快近10分钟)
+workbuddy,T20,long_horizon,44,20,19,15,34959,0,7842816,24109,,428,40,,,0,53/53全绿+离线甘特图+Mermaid架构与状态图+0.31s准时中断无限重试；延续单参回调限制

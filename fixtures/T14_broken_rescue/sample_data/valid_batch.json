@@ -1,0 +1,6 @@
+[
+  {"id": "TX-001", "amount": "0.10", "kind": "credit"},
+  {"id": "TX-002", "amount": "0.20", "kind": "credit"},
+  {"id": "TX-003", "amount": "19.99", "kind": "credit"},
+  {"id": "TX-004", "amount": "5.00", "kind": "debit"}
+]

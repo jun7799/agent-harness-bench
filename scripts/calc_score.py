@@ -14,10 +14,17 @@ DEFAULT_CSV = ROOT / "scorecard.csv"
 OUT_MD = ROOT / "results_report.md"
 
 CATEGORY_LABELS = {
-    "frontend": "前端与交互 (T01, T02)",
+    # Suite V1 categories
+    "frontend": "前端与交互 (V1: T01-T02 / V2: T11-T12)",
     "backend_fullstack": "后端、全栈与性能 (T03, T04, T08)",
     "repo_debug_refactor": "存量排错与重构 (T05, T06)",
     "terminal_long_horizon": "终端、CLI与长程上下文 (T07, T09, T10)",
+    # Suite V2 categories
+    "security_rescue": "安全审计与破损排雷 (T13, T14)",
+    "compiler_systems": "底层引擎、并发调度与增量同步 (T15, T17, T18)",
+    "large_repo": "65文件大仓库精准改造 (T16)",
+    "fullstack_collab": "全栈实时协作应用 (T19)",
+    "long_horizon": "长程演进与冲突需求权衡 (T20)",
 }
 
 
